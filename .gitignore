@@ -1,0 +1,17 @@
+# competition data and outputs belong to the organizers
+student_resource/
+dataset/
+output*/
+*.tsv
+*.zip
+# intermediate files
+work/
+*.parquet
+ce*_fold*/
+*.txt.lgb
+lgb_*.txt
+# Python / OS
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
